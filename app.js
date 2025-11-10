@@ -22,7 +22,6 @@ let tie;
 
 const squareEls = document.querySelectorAll(".sqr");
 const messageEl = document.querySelector("#message");
-const resetBtnEl = document.querySelector("#reset");
 
 /*-------------------------------- Functions --------------------------------*/
 
@@ -54,19 +53,6 @@ const checkForWinner = () => {
     winner = true;
   }
 };
-
-// Level Up approach:
-// const checkForWinner = () => {
-//   winningCombos.forEach((winningCombo) => {
-//     if (
-//       board[winningCombo[0]] !== '' &&
-//       board[winningCombo[0]] === board[winningCombo[1]] &&
-//       board[winningCombo[0]] === board[winningCombo[2]]
-//     ) {
-//       winner = true;
-//     }
-//   })
-// };
 
 const switchPlayerTurn = () => {
   if (winner) {
@@ -143,4 +129,3 @@ init();
 squareEls.forEach((square) => {
   square.addEventListener("click", handleClick);
 });
-resetBtnEl.addEventListener("click", init);
